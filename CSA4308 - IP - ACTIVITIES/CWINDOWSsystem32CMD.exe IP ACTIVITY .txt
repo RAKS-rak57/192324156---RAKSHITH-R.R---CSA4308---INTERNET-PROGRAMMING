@@ -1,0 +1,87 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\RAKSHITH.R.R>nslookup google.com
+Server:  s3.saveetha.net
+Address:  172.21.100.31
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4007:831::200e
+          142.250.134.100
+          142.250.134.113
+          142.250.134.139
+          142.250.134.101
+          142.250.134.138
+          142.250.134.102
+
+
+C:\Users\RAKSHITH.R.R>ping google.com
+
+Pinging google.com [142.250.134.113] with 32 bytes of data:
+Reply from 142.250.134.113: bytes=32 time=24ms TTL=111
+Reply from 142.250.134.113: bytes=32 time=22ms TTL=111
+Reply from 142.250.134.113: bytes=32 time=100ms TTL=111
+Reply from 142.250.134.113: bytes=32 time=42ms TTL=111
+
+Ping statistics for 142.250.134.113:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 22ms, Maximum = 100ms, Average = 47ms
+
+C:\Users\RAKSHITH.R.R>
+C:\Users\RAKSHITH.R.R>nslookup youtube.com
+Server:  s3.saveetha.net
+Address:  172.21.100.31
+
+Non-authoritative answer:
+DNS request timed out.
+    timeout was 2 seconds.
+Name:    youtube.com
+Addresses:  142.251.157.4
+          142.251.156.4
+          142.251.152.4
+          142.251.153.4
+          142.251.154.4
+          142.251.155.4
+          142.251.151.4
+          142.251.150.4
+
+
+C:\Users\RAKSHITH.R.R>ping youtube.com
+
+Pinging youtube.com [142.251.157.4] with 32 bytes of data:
+Reply from 142.251.157.4: bytes=32 time=5ms TTL=117
+Reply from 142.251.157.4: bytes=32 time=5ms TTL=117
+Reply from 142.251.157.4: bytes=32 time=5ms TTL=117
+Reply from 142.251.157.4: bytes=32 time=6ms TTL=117
+
+Ping statistics for 142.251.157.4:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 5ms, Maximum = 6ms, Average = 5ms
+
+C:\Users\RAKSHITH.R.R>
+C:\Users\RAKSHITH.R.R>nslookup github.com
+Server:  s3.saveetha.net
+Address:  172.21.100.31
+
+Non-authoritative answer:
+Name:    github.com
+Address:  20.207.73.82
+
+
+C:\Users\RAKSHITH.R.R>ping github.com
+
+Pinging github.com [20.207.73.82] with 32 bytes of data:
+Reply from 20.207.73.82: bytes=32 time=20ms TTL=114
+Reply from 20.207.73.82: bytes=32 time=19ms TTL=114
+Reply from 20.207.73.82: bytes=32 time=17ms TTL=114
+Reply from 20.207.73.82: bytes=32 time=18ms TTL=114
+
+Ping statistics for 20.207.73.82:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 20ms, Average = 18ms
+
+C:\Users\RAKSHITH.R.R>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arjun Lens Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Embedded CSS */
+    h2 { color: #8b4513; }            /* beats external h2: same specificity, later */
+    .price td, .price th { border: 1px solid #999; padding: 6px 14px; }
+    .price { border-collapse: collapse; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="letter-spacing: 3px; margin: 0;">Arjun Lens Studio</h1> <!-- Inline CSS -->
+    <nav><a href="#work">Work</a><a href="#rates">Rates</a><a href="#demo">CSS demo</a></nav>
+  </header>
+  <main>
+    <section id="work">
+      <h2>Portfolio</h2>
+      <div class="gallery">
+        <figure><img src="images/photo1.jpg" alt="Sunset over hills"><figcaption>Sunset</figcaption></figure>
+        <figure><img src="images/photo2.jpg" alt="Green hills under a blue sky"><figcaption>Morning</figcaption></figure>
+        <figure><img src="images/photo3.jpg" alt="Hills at night"><figcaption style="color: crimson;">Night (inline colour)</figcaption></figure>
+      </div>
+    </section>
+    <section id="rates">
+      <h2>Rates (sample)</h2>
+      <table class="price">
+        <tr><th>Shoot</th><th>Price</th></tr>
+        <tr><td>Portrait</td><td>₹2,000</td></tr>
+        <tr><td>Event</td><td>₹8,000</td></tr>
+        <tr><td>Wedding</td><td>₹25,000</td></tr>
+      </table>
+    </section>
+    <section id="demo">
+      <h2>Cascade, specificity and inheritance</h2>
+      <p id="t1">1. Element selector only: gray</p>
+      <p id="t2" class="note">2. Class beats element: blue</p>
+      <p id="t3" class="note rare">3. Two classes and element: teal</p>
+      <p id="special" class="note">4. ID beats class: purple</p>
+      <p id="t5" class="order">5. Source order: brown</p>
+      <p id="t6" class="note" style="color: green;">6. Inline beats class: green</p>
+      <p id="t7" class="force" style="color: green;">7. !important beats inline: red</p>
+      <div class="box">
+        Parent box
+        <p id="t8">8. Direct rule beats inherited colour: gray</p>
+        <span id="t9">9. Colour inherited: dark green, border not inherited</span><br>
+        <div id="t10" class="child-inherit">10. Border inherited using the inherit keyword</div>
+      </div>
+    </section>
+  </main>
+  <footer><p><small>Fictional studio for CSA43. Images are generated placeholders.</small></p></footer>
+</body>
+</html>

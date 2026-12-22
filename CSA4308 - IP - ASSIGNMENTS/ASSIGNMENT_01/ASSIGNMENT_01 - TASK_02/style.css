@@ -1,0 +1,24 @@
+/* External CSS */
+body { font-family: Georgia, serif; color: #333; margin: 0 auto; max-width: 900px; padding: 16px; background: #fafafa; }
+header { background: #222; color: #fff; padding: 16px; text-align: center; }
+nav a { color: inherit; margin: 0 10px; }
+h2 { color: navy; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+figure { margin: 0; border: 1px solid #ccc; padding: 8px; background: #fff; }
+figure img { width: 100%; display: block; }
+figcaption { text-align: center; }
+
+/* Cascade and specificity demo */
+#demo p { font-size: 18px; }          /* (1,0,1) */
+p { color: gray; }                    /* (0,0,1) */
+.note { color: blue; }                /* (0,1,0) */
+p.note.rare { color: teal; }          /* (0,2,1) */
+#special { color: purple; }           /* (1,0,0) */
+.order { color: orange; }
+.order { color: brown; }              /* same specificity: later wins */
+.force { color: red !important; }
+
+/* Inheritance demo */
+.box { color: darkgreen; border: 2px solid darkgreen; padding: 8px; }
+.box .child-inherit { border: inherit; }
+@media (max-width: 500px) { header { text-align: left; } }

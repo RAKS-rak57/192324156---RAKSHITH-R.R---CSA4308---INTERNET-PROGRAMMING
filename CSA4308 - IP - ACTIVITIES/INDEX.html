@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <style>
+    h1, h2, p {
+        color: gold;
+        text-shadow: 0 0 10px gold,
+                     0 0 20px orange,
+                     0 0 30px goldenrod;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from {
+            text-shadow: 0 0 5px gold;
+        }
+        to {
+            text-shadow: 0 0 20px gold,
+                         0 0 30px orange,
+                         0 0 40px goldenrod;
+        }
+    }
+</style>
+</head>
+<body style="text-align:center; font-family:'Times New Roman', Times, serif;background-color: black;color: goldenrod;">
+
+    <h1>Rakshith R.R</h1>
+
+    <h2>About Me</h2>
+    <p>
+        My name is Rakshith R.R . I am a B.Tech student
+        specializing in Artificial Intelligence and
+        Data Science. I am passionate about programming,
+        web development, and learning new technologies.
+    </p>
+
+    <h2>My Profile Picture</h2>
+
+    <input type="file" accept="image/*"
+           onchange="showImage(event)">
+
+    <br><br>
+
+    <img id="profile" width="200" alt="Profile preview">
+
+    <script>
+        function showImage(event) {
+            const file = event.target.files[0];
+            if (file) {
+                document.getElementById("profile").src =
+                    URL.createObjectURL(file);
+            }
+        }
+    </script>
+
+</body>
+</html>

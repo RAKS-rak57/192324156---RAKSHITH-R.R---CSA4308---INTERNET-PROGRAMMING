@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenLeaf Community Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>GreenLeaf Community Library</h1><nav aria-label="Main"><a href="index.html">Home</a> <a href="register.html">Join</a></nav></header>
+<main>
+  <section>
+    <h2>This week</h2>
+    <article>
+      <h3>Reading Circle</h3>
+      <p>Join us on <time datetime="2027-01-09">9 January 2027</time>. <mark>Free entry.</mark></p>
+    </article>
+    <details><summary>Opening hours</summary><p>Monday to Saturday, 9 AM to 7 PM.</p></details>
+    <p>Reading goal: <progress value="65" max="100">65%</progress> Seats in use: <meter value="18" min="0" max="40">18/40</meter></p>
+  </section>
+  <section>
+    <h2>Books issued (sample data)</h2>
+    <canvas id="chart" width="360" height="160">Books issued chart</canvas>
+    <svg width="90" height="90" role="img" aria-label="Library logo"><circle cx="45" cy="45" r="40" fill="#2e7d32"/><text x="45" y="53" text-anchor="middle" fill="#fff" font-size="24">GL</text></svg>
+  </section>
+  <section>
+    <h2>Virtual tour</h2>
+    <figure><video src="media/tour.webm" controls muted width="320"></video><figcaption>Placeholder tour clip</figcaption></figure>
+    <audio src="media/chime.wav" controls></audio>
+  </section>
+  <section>
+    <h2>My reading list</h2>
+    <ul id="books"><li draggable="true">Wings of Fire</li></ul>
+    <div id="shelf">Drag a book here</div>
+    <button id="locate">Find my location</button> <output id="where"></output>
+  </section>
+</main>
+<aside><h2>Notice</h2><p>Return books within 14 days.</p></aside>
+<footer><p><small>Demo site for CSA43. All data is fictional.</small></p></footer>
+<script src="app.js"></script>
+</body>
+</html>

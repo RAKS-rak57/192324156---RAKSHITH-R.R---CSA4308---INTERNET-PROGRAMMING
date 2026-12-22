@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join - GreenLeaf Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>GreenLeaf Community Library</h1><nav aria-label="Main"><a href="index.html">Home</a> <a href="register.html">Join</a></nav></header>
+<main>
+  <section>
+    <h2>Membership form</h2>
+    <form id="join">
+      <label>Name <input name="name" required autofocus placeholder="Full name"></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Phone <input type="tel" name="phone" pattern="[0-9]{10}" required></label>
+      <label>Date of joining <input type="date" name="date"></label>
+      <label>Favourite genre <input list="genres" name="genre"></label>
+      <datalist id="genres"><option value="Science"><option value="History"><option value="Fiction"></datalist>
+      <label>Books per month <input type="range" name="count" min="1" max="10" value="3"></label>
+      <button>Register</button>
+    </form>
+    <output id="msg"></output>
+  </section>
+</main>
+<footer><p><small>Demo site for CSA43. All data is fictional.</small></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
