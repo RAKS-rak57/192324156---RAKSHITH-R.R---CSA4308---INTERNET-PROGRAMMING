@@ -1,0 +1,45 @@
+:root { --brand: #9b2226; --accent: hsl(27, 87%, 67%); }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 940px; font-family: system-ui, sans-serif; color: rgb(45, 35, 30); background: #fffaf5; }
+nav { display: flex; justify-content: space-between; padding: 14px 24px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+nav a { color: var(--brand); margin-left: 16px; text-decoration: none; }
+
+/* 1. Backgrounds: layered gradients, size, position */
+.hero { padding: 64px 24px; text-align: center; color: #fff;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(255,220,150,.7), transparent 40%),
+    linear-gradient(135deg, var(--brand), var(--accent));
+  background-size: cover; }
+/* 4. Shadows on text */
+.hero h1 { font-size: 44px; margin: 0; text-shadow: 3px 3px 6px rgba(0,0,0,.45); }
+.button { display: inline-block; margin-top: 16px; padding: 12px 28px; border-radius: 30px;
+  background: #fff; color: var(--brand); box-shadow: 0 6px 14px rgba(0,0,0,.3); transition: transform .2s; }
+.button:hover { transform: translateY(-3px) scale(1.05); }
+
+section { padding: 16px 24px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { padding: 18px; border-radius: 14px; background: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+.card.inset { box-shadow: inset 0 0 14px rgba(155,34,38,.35); }
+.card.layered { box-shadow: 6px 6px 0 var(--accent), 12px 12px 0 var(--brand); }
+
+/* 2. Border images */
+.frame { border: 18px solid transparent; border-image: url("frame.svg") 30 round; padding: 14px; text-align: center; }
+.gradient-border { border: 8px solid; border-image: linear-gradient(90deg, var(--brand), gold, teal) 1; padding: 14px; margin-top: 16px; }
+
+/* 3. Colours */
+.swatches { display: flex; gap: 10px; flex-wrap: wrap; }
+.swatches div { width: 130px; padding: 26px 8px; text-align: center; color: #fff; }
+.c1 { background: #9b2226; }
+.c2 { background: rgb(0, 95, 115); }
+.c3 { background: rgba(0, 95, 115, .55); }
+.c4 { background: hsl(140, 45%, 32%); }
+.c5 { background: hsla(140, 45%, 32%, .55); }
+
+/* 5. Text effects */
+.gradient-text { font-size: 34px; font-weight: 800; background: linear-gradient(90deg, var(--brand), teal);
+  -webkit-background-clip: text; background-clip: text; color: transparent; }
+.outline { font-size: 30px; font-weight: 800; color: #fff; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000; }
+.glow { font-size: 30px; color: #fff; background: #111; padding: 8px 14px; text-shadow: 0 0 8px #0ff, 0 0 18px #0ff; }
+.ellipsis { width: 260px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border: 1px dashed #999; }
+.wrap { width: 160px; overflow-wrap: break-word; border: 1px dashed #999; }
+footer { padding: 16px; text-align: center; background: #2b2d42; color: #fff; }
