@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Campus Notes PWA</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Campus Notes</h1></header>
+  <main>
+    <p id="net" role="status"></p>
+    <p id="sw">Service worker: starting</p>
+    <h2>Notices</h2>
+    <ul id="list"></ul>
+    <button id="notify">Send test notification</button>
+    <p id="msg" role="status"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

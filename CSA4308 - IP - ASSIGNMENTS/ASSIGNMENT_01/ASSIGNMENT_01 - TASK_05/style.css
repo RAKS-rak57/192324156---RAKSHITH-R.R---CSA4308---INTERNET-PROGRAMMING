@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f1f5f9; }
+header { background: #1d4ed8; color: #fff; padding: 12px 20px; }
+main { padding: 16px 20px; max-width: 700px; }
+li { background: #fff; margin: 8px 0; padding: 12px; border-radius: 8px; list-style: none; }
+ul { padding: 0; }
+button { padding: 10px 18px; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; }

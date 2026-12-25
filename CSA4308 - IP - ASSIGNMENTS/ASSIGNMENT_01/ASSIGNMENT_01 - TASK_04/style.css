@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 940px; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; padding: 16px; }
+h1 { text-align: center; }
+.row { display: flex; flex-wrap: wrap; gap: 36px; padding: 24px 8px; }
+.tile { width: 120px; height: 80px; display: grid; place-items: center; background: #38bdf8; color: #0f172a; border-radius: 10px; font-weight: 700; }
+.slot { outline: 2px dashed #64748b; border-radius: 10px; }
+
+/* 2D transformations */
+.translate { transform: translate(14px, 14px); }
+.rotate    { transform: rotate(20deg); }
+.scale     { transform: scale(1.2); }
+.skew      { transform: skew(-18deg, 4deg); }
+.matrix    { transform: matrix(1, .2, -.3, 1, 0, 0); }
+
+/* 3D transformations */
+.d3 { perspective: 400px; }
+.rx { transform: rotateX(50deg); }
+.ry { transform: rotateY(50deg); }
+.tz { transform: translateZ(80px); }
+
+/* Transitions */
+.card { transition: transform .6s ease, background-color .6s linear, border-radius .6s ease-in-out; cursor: pointer; }
+.card:hover, .card:focus { transform: translateY(-12px) rotate(4deg) scale(1.1); background-color: #f472b6; border-radius: 40px; }
+
+/* Keyframe animations */
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-40px); } }
+@keyframes spin   { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes pulse  { 0% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.25); opacity: .6; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes colour { 0% { background: #38bdf8; } 50% { background: #a3e635; } 100% { background: #fb923c; } }
+.bounce { animation: bounce 1.2s ease-in-out infinite; }
+.spin   { animation: spin 3s linear infinite; }
+.pulse  { animation: pulse 2s ease infinite; }
+.colour { animation: colour 4s linear infinite alternate; }
+
+/* CSS marquee */
+.marquee { overflow: hidden; white-space: nowrap; background: #facc15; color: #0f172a; padding: 10px 0; font-weight: 700; border-radius: 8px; }
+.marquee span { display: inline-block; padding-left: 100%; animation: scroll 12s linear infinite; }
+.marquee:hover span { animation-play-state: paused; }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+
+@media (prefers-reduced-motion: reduce) { *, .marquee span { animation: none !important; transition: none !important; } .marquee span { padding-left: 8px; white-space: normal; } .marquee { white-space: normal; } }
